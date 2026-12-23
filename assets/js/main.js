@@ -7,6 +7,7 @@
 
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var scrollBehavior = reduceMotion ? "auto" : "smooth";
+  var DESKTOP_MIN = 1024;
   var $ = function (sel, ctx) { return (ctx || document).querySelector(sel); };
   var $$ = function (sel, ctx) {
     return Array.prototype.slice.call((ctx || document).querySelectorAll(sel));
@@ -64,7 +65,7 @@
   function syncTopbar() {
     if (!topbar) return;
     var rect = topbar.getBoundingClientRect();
-    var mobile = window.innerWidth <= 900;
+    var mobile = window.innerWidth < DESKTOP_MIN;
     document.documentElement.style.setProperty(
       "--sidebar-w",
       mobile ? "0px" : Math.round(rect.width) + "px"
@@ -155,7 +156,7 @@
       if (e.key === "Escape") setMenu(false);
     });
     window.addEventListener("resize", function () {
-      if (window.innerWidth > 900) setMenu(false);
+      if (window.innerWidth >= DESKTOP_MIN) setMenu(false);
     });
   }
 
@@ -221,12 +222,14 @@
     sections.forEach(function (s) { navObserver.observe(s); });
   }
 
-  /* ---------------- 点击邮箱文字复制（小图标单独跳 mailto） ---------------- */
+  /* ---------------- 复制邮箱（与发邮件是两个明确的操作） ---------------- */
   var copyBtn = $(".mail-copy");
   if (copyBtn) {
     var mailResetTimer = null;
     var mail = copyBtn.dataset.mail || copyBtn.textContent.trim();
     var mailLabel = "复制邮箱地址 " + mail;
+    var mailText = $(".mail-copy__text", copyBtn);
+    var mailTextIdle = mailText ? mailText.textContent : "复制邮箱";
     copyBtn.setAttribute("aria-label", mailLabel);
 
     copyBtn.addEventListener("click", function () {
@@ -236,15 +239,15 @@
           return;
         }
         copyBtn.classList.add("is-copied");
-        if (copyBtn.parentNode) copyBtn.parentNode.classList.add("is-copied");
+        if (mailText) mailText.textContent = "已复制";
         copyBtn.setAttribute("aria-label", "已复制邮箱地址 " + mail);
         announce("邮箱地址已复制");
         window.clearTimeout(mailResetTimer);
         mailResetTimer = window.setTimeout(function () {
           copyBtn.classList.remove("is-copied");
-          if (copyBtn.parentNode) copyBtn.parentNode.classList.remove("is-copied");
+          if (mailText) mailText.textContent = mailTextIdle;
           copyBtn.setAttribute("aria-label", mailLabel);
-        }, 1600);
+        }, 1800);
       });
     });
   }
@@ -270,8 +273,19 @@
 
     var triggers = $$(".js-open-nav");
     var searchInput = $("#quickSearch");
+    var linksTools = $("#linksTools");
+    var filterGroup = $("#filterGroup");
     var filterChips = $$(".filter-chip", linksView);
     var cards = $$(".quick-card", linksView);
+    /* 官网图标加载失败时，回退到原来的字母/文字标识 */
+    $$(".quick-card__icon img", linksView).forEach(function (img) {
+      function useFallback() {
+        var icon = img.parentElement;
+        if (icon) icon.classList.add("is-fallback");
+      }
+      img.addEventListener("error", useFallback);
+      if (img.complete && !img.naturalWidth) useFallback();
+    });
     var emptyState = $("#quickEmpty");
     var resetBtn = $("#quickReset");
     var linksHeading = $("#linksTitle");
@@ -288,27 +302,43 @@
       return (s || "").toLowerCase().replace(/\s+/g, " ").trim();
     }
 
+    /* data-cat 支持空格分隔的多个分类，如 "friend partner" */
+    function catsOf(card) {
+      return (card.dataset.cat || "").split(/\s+/).filter(Boolean);
+    }
+
     function fillCounts() {
       var counts = { all: cards.length };
       cards.forEach(function (card) {
-        var cat = card.dataset.cat;
-        counts[cat] = (counts[cat] || 0) + 1;
+        catsOf(card).forEach(function (cat) {
+          counts[cat] = (counts[cat] || 0) + 1;
+        });
       });
       $$(".chip-count", linksView).forEach(function (el) {
         var key = el.getAttribute("data-count");
         if (key && counts[key] != null) el.textContent = String(counts[key]);
       });
+      var categoriesWithEntries = 0;
       filterChips.forEach(function (chip) {
         var key = chip.getAttribute("data-filter");
-        if (key && key !== "all") chip.disabled = !counts[key];
+        if (key && key !== "all") {
+          var hasEntries = !!counts[key];
+          chip.disabled = !hasEntries;
+          /* 空分类不占位置；只保留真正有内容的分类 */
+          chip.hidden = !hasEntries;
+          if (hasEntries) categoriesWithEntries++;
+        }
       });
+      /* 只有一个入口时不需要搜索/筛选；以后卡片多了会自动出现 */
+      if (linksTools) linksTools.hidden = cards.length < 2;
+      if (filterGroup) filterGroup.hidden = categoriesWithEntries < 2;
     }
 
     function apply(shouldAnnounce) {
       var q = norm(query);
       var shown = 0;
       cards.forEach(function (card) {
-        var okCat = activeCat === "all" || card.dataset.cat === activeCat;
+        var okCat = activeCat === "all" || catsOf(card).indexOf(activeCat) !== -1;
         var okQuery = !q || norm(card.dataset.text).indexOf(q) !== -1;
         var isVisible = okCat && okQuery;
         card.hidden = !isVisible;
@@ -467,7 +497,8 @@
       }
 
       var tag = (e.target && e.target.tagName) || "";
-      if (e.key === "/" && !/^(INPUT|TEXTAREA|SELECT)$/.test(tag)) {
+      if (e.key === "/" && searchInput && linksTools && !linksTools.hidden &&
+          !/^(INPUT|TEXTAREA|SELECT)$/.test(tag)) {
         e.preventDefault();
         if (searchInput) {
           searchInput.focus();

@@ -16,15 +16,18 @@
 <meta property="og:title" content="Logist的个人主页">
 <meta property="og:description" content="Logist 的个人主页，记录一些写过的代码和小项目。">
 <meta property="og:url" content="https://logist1024.github.io/">
-<meta property="og:image" content="https://logist1024.github.io/favicon.png">
-<meta property="og:image:alt" content="Logist 的头像">
-<meta property="og:image:width" content="160">
-<meta property="og:image:height" content="160">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://logist1024.github.io/favicon.png">
+<meta property="og:image" content="https://logist1024.github.io/assets/img/og-cover.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Logist 的个人主页：你好，我是 Logist，记录写过的代码和小项目">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Logist的个人主页">
+<meta name="twitter:description" content="Logist 的个人主页，记录一些写过的代码和小项目。">
+<meta name="twitter:image" content="https://logist1024.github.io/assets/img/og-cover.png">
 <meta name="theme-color" content="#fefbf9">
 
-<link rel="icon" href="favicon.png?v=avatar" type="image/png">
+<link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="favicon.png?v=avatar">
 <link rel="stylesheet" href="assets/css/style.css">
 <link rel="preload" href="assets/fonts/Inter.woff2" as="font" type="font/woff2" crossorigin>
@@ -48,7 +51,7 @@
   <header class="site-header" id="siteHeader">
     <div class="wrap header-inner">
       <a class="brand" href="#top" aria-label="Logist的个人主页，回到顶部">
-        <span class="brand-mark" aria-hidden="true"><img src="favicon.png?v=avatar" alt="" width="28" height="28" decoding="async"></span>
+        <span class="brand-mark" aria-hidden="true"><img src="assets/img/avatar.webp" alt="" width="28" height="28" decoding="async"></span>
         <span class="brand-text">Logist的个人主页</span>
       </a>
 
@@ -92,7 +95,7 @@
       </p>
 
       <h1 id="heroTitle" class="hero-title" data-reveal>
-        你好，我是 <span class="hero-avatar"><img src="favicon.png?v=avatar" alt="" width="68" height="68" decoding="async"></span><em class="hero-name">Logist</em>
+        你好，我是 <span class="hero-avatar"><img src="assets/img/avatar.webp" alt="" width="68" height="68" decoding="async"></span><em class="hero-name">Logist</em>
       </h1>
 
       <p class="hero-desc" data-reveal>
@@ -100,6 +103,10 @@
       </p>
 
       <div class="hero-actions" data-reveal>
+        <a href="#work" class="btn btn-primary">
+          查看项目
+          <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M8 3v10M3.5 8.5 8 13l4.5-4.5"/></svg>
+        </a>
         <a href="#contact" class="btn btn-ghost">联系我</a>
       </div>
     </div>
@@ -140,7 +147,7 @@
         <div class="work-top">
           <span class="work-tag">Web 应用</span>
         </div>
-        <h3>MCSerAuth — 论坛 + Minecraft 外置登录</h3>
+        <h3><a href="https://github.com/Logist1024/MCSerAuth" target="_blank" rel="noopener">MCSerAuth — 论坛 + Minecraft 外置登录</a></h3>
         <p>
           给第三方 Minecraft 服务器写的一套社区工具：玩家用一个账号就能逛论坛、传皮肤，
           并在 HMCL / PCL2 / Prism 里登录进服。后端 NestJS，前端 Next.js，
@@ -152,7 +159,7 @@
         <div class="work-links">
           <a href="https://github.com/Logist1024/MCSerAuth" target="_blank" rel="noopener" aria-label="查看 MCSerAuth 源码（在新窗口打开）">
             <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
-            源码
+            查看源码
           </a>
         </div>
       </article>
@@ -161,7 +168,7 @@
         <div class="work-top">
           <span class="work-tag">Minecraft 插件</span>
         </div>
-        <h3>ServerTicket — 服务器工单插件</h3>
+        <h3><a href="https://github.com/Logist1024/ServerTicket" target="_blank" rel="noopener">ServerTicket — 服务器工单插件</a></h3>
         <p>
           一个轻量的工单与反馈插件：玩家用指令提交问题，按分类通知管理员，
           支持邮件提醒、离线补发、提交限流和中英双语。核心逻辑写了一些单元测试。
@@ -172,7 +179,7 @@
         <div class="work-links">
           <a href="https://github.com/Logist1024/ServerTicket" target="_blank" rel="noopener" aria-label="查看 ServerTicket 源码（在新窗口打开）">
             <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
-            源码
+            查看源码
           </a>
         </div>
       </article>
@@ -181,7 +188,7 @@
         <div class="work-top">
           <span class="work-tag">Minecraft 插件</span>
         </div>
-        <h3>MCAgora — 公会与经济系统</h3>
+        <h3><a href="https://github.com/Logist1024/MCAgora" target="_blank" rel="noopener">MCAgora — 公会与经济系统</a></h3>
         <p>
           给朋友的小服务器写的玩法插件：公会、职位、资金池、交易抽成和金币物品。
           写操作做了串行和事务处理，也写过并发压测来检查总账。
@@ -192,7 +199,7 @@
         <div class="work-links">
           <a href="https://github.com/Logist1024/MCAgora" target="_blank" rel="noopener" aria-label="查看 MCAgora 源码（在新窗口打开）">
             <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
-            源码
+            查看源码
           </a>
         </div>
       </article>
@@ -209,13 +216,16 @@
         欢迎给我找麻烦
       </p>
 
+      <p class="contact-email"><span class="sr-only">邮箱：</span>logist1024@hotmail.com</p>
       <div class="contact-actions">
-        <div class="mail">
-          <button class="mail-copy" type="button" data-mail="logist1024@hotmail.com" title="点击复制邮箱地址" aria-label="复制邮箱地址 logist1024@hotmail.com">logist1024@hotmail.com</button>
-          <a class="mail-orb" href="mailto:logist1024@hotmail.com" aria-label="打开邮件程序，发送邮件至 logist1024@hotmail.com">
-            <svg viewBox="0 0 20 20" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M2.5 5.5h15v9h-15zM3 6l7 5 7-5"/></svg>
-          </a>
-        </div>
+        <button class="btn btn-primary mail-copy" type="button" data-mail="logist1024@hotmail.com" title="复制邮箱地址" aria-label="复制邮箱地址 logist1024@hotmail.com">
+          <svg viewBox="0 0 20 20" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M7 7V3.5h9.5V13H13M3.5 7H13v9.5H3.5z"/></svg>
+          <span class="mail-copy__text">复制邮箱</span>
+        </button>
+        <a class="btn btn-ghost" href="mailto:logist1024@hotmail.com" title="打开邮件程序" aria-label="打开邮件程序，发送邮件至 logist1024@hotmail.com">
+          <svg viewBox="0 0 20 20" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M2.5 5.5h15v9h-15zM3 6l7 5 7-5"/></svg>
+          发邮件
+        </a>
       </div>
     </div>
   </div>
@@ -236,56 +246,153 @@
 
 <section class="section links-section" aria-labelledby="linksTitle">
   <div class="wrap">
-      <div class="links-tools">
-        <h1 class="sr-only" id="linksTitle" tabindex="-1">网站导航</h1>
-        <div class="search-box">
-          <svg class="search-icon" viewBox="0 0 20 20" width="17" height="17" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M8.5 3a5.5 5.5 0 1 0 3.4 9.8l4.15 4.15M8.5 3a5.5 5.5 0 0 1 3.4 9.8"/></svg>
-          <input type="search" id="quickSearch" placeholder="搜索名称、描述或网址…" autocomplete="off" aria-label="搜索导航链接" title="按 / 快速搜索">
-          <kbd class="search-kbd" aria-hidden="true">/</kbd>
-        </div>
+    <header class="links-head">
+      <h1 id="linksTitle" tabindex="-1">网站导航</h1>
+      <p class="links-lead">常用入口都收在这里。</p>
+    </header>
 
-        <div class="filter-chips" role="group" aria-label="按分类筛选">
-          <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">全部 <span class="chip-count" data-count="all">0</span></button>
-          <button class="filter-chip" type="button" data-filter="frequent" aria-pressed="false">常用 <span class="chip-count" data-count="frequent">0</span></button>
-          <button class="filter-chip" type="button" data-filter="sponsor" aria-pressed="false">赞助 <span class="chip-count" data-count="sponsor">0</span></button>
-          <button class="filter-chip" type="button" data-filter="partner" aria-pressed="false">合作 <span class="chip-count" data-count="partner">0</span></button>
-          <button class="filter-chip" type="button" data-filter="promo" aria-pressed="false">推广 <span class="chip-count" data-count="promo">0</span></button>
-          <button class="filter-chip" type="button" data-filter="friend" aria-pressed="false">友链 <span class="chip-count" data-count="friend">0</span></button>
-        </div>
+    <div class="links-tools" id="linksTools" hidden>
+      <div class="search-box">
+        <svg class="search-icon" viewBox="0 0 20 20" width="17" height="17" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M8.5 3a5.5 5.5 0 1 0 3.4 9.8l4.15 4.15M8.5 3a5.5 5.5 0 0 1 3.4 9.8"/></svg>
+        <input type="search" id="quickSearch" placeholder="搜索名称、描述或网址…" autocomplete="off" aria-label="搜索导航链接" title="按 / 快速搜索">
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
       </div>
 
-      <div class="quick-grid" id="quickGrid">
-        <div class="quick-card" data-cat="frequent" data-text="github 代码托管 版本控制 协作">
-          <a class="quick-card__main" href="https://github.com" target="_blank" rel="noopener">
-            <span class="quick-card__icon" aria-hidden="true">G</span>
-            <span class="quick-card__info">
-              <span class="quick-card__titleline"><span class="quick-card__title">GitHub <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5 11 11 5M6.5 5H11v4.5"/></svg></span><span class="quick-card__tag">常用</span></span>
-              <span class="quick-card__desc">代码托管与协作平台</span>
-              <span class="quick-card__url mono">github.com</span>
-            </span>
-          </a>
-          <button class="quick-card__copy" type="button" data-url="https://github.com" data-name="GitHub" title="复制链接" aria-label="复制 GitHub 链接"><svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M7 7V3.5h9.5V13H13M3.5 7H13v9.5H3.5z"/></svg></button>
-        </div>
+      <div class="filter-chips" id="filterGroup" role="group" aria-label="按分类筛选">
+        <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">全部 <span class="chip-count" data-count="all">0</span></button>
+        <button class="filter-chip" type="button" data-filter="frequent" aria-pressed="false">常用 <span class="chip-count" data-count="frequent">0</span></button>
+        <button class="filter-chip" type="button" data-filter="sponsor" aria-pressed="false">赞助 <span class="chip-count" data-count="sponsor">0</span></button>
+        <button class="filter-chip" type="button" data-filter="partner" aria-pressed="false">合作伙伴 <span class="chip-count" data-count="partner">0</span></button>
+        <button class="filter-chip" type="button" data-filter="promo" aria-pressed="false">推广 <span class="chip-count" data-count="promo">0</span></button>
+        <button class="filter-chip" type="button" data-filter="friend" aria-pressed="false">友链 <span class="chip-count" data-count="friend">0</span></button>
+      </div>
+    </div>
+
+    <div class="quick-grid" id="quickGrid">
+      <div class="quick-card" data-cat="frequent" data-text="github 代码托管 版本控制 协作">
+        <a class="quick-card__main" href="https://github.com" target="_blank" rel="noopener">
+          <span class="quick-card__icon" aria-hidden="true">
+            <img src="assets/img/site-icons/github.svg" alt="" width="30" height="30" decoding="async">
+            <span class="quick-card__icon-fallback">G</span>
+          </span>
+          <span class="quick-card__info">
+            <span class="quick-card__titleline"><span class="quick-card__title">GitHub <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5 11 11 5M6.5 5H11v4.5"/></svg></span><span class="quick-card__tag">常用</span></span>
+            <span class="quick-card__desc">代码托管与协作平台</span>
+            <span class="quick-card__url mono">github.com</span>
+          </span>
+        </a>
+        <button class="quick-card__copy" type="button" data-url="https://github.com" data-name="GitHub" title="复制链接" aria-label="复制 GitHub 链接"><svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M7 7V3.5h9.5V13H13M3.5 7H13v9.5H3.5z"/></svg></button>
       </div>
 
-      <div class="quick-empty" id="quickEmpty" hidden>
-        <span aria-hidden="true">⌕</span>
-        <p>没有找到匹配的链接</p>
-        <button type="button" class="btn btn-ghost" id="quickReset">清除筛选</button>
+      <div class="quick-card quick-card--multi-tag" data-cat="friend partner" data-text="hapi h-s ai 接口 网关 管理面板 友链 合作伙伴 合作 ai.h-s.tech">
+        <a class="quick-card__main" href="https://ai.h-s.tech/" target="_blank" rel="noopener">
+          <span class="quick-card__icon" aria-hidden="true">
+            <img src="assets/img/site-icons/hapi.png" alt="" width="30" height="30" decoding="async">
+            <span class="quick-card__icon-fallback">H</span>
+          </span>
+          <span class="quick-card__info">
+            <span class="quick-card__titleline"><span class="quick-card__title">HAPI <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5 11 11 5M6.5 5H11v4.5"/></svg></span><span class="quick-card__tags"><span class="quick-card__tag">友链</span><span class="quick-card__tag quick-card__tag--partner">合作伙伴</span></span></span>
+            <span class="quick-card__desc">统一的 AI 接口网关与管理面板</span>
+            <span class="quick-card__url mono">ai.h-s.tech</span>
+          </span>
+        </a>
+        <button class="quick-card__copy" type="button" data-url="https://ai.h-s.tech/" data-name="HAPI" title="复制链接" aria-label="复制 HAPI 链接"><svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M7 7V3.5h9.5V13H13M3.5 7H13v9.5H3.5z"/></svg></button>
       </div>
+
+      <div class="quick-card" data-cat="promo" data-text="雨云 rainyun 云服务 云服务器 推广 邀请 rainyun.com">
+        <a class="quick-card__main" href="https://www.rainyun.com/MTI0MjEyNw==_" target="_blank" rel="noopener">
+          <span class="quick-card__icon" aria-hidden="true">
+            <img src="assets/img/site-icons/rainyun.png" alt="" width="30" height="30" decoding="async">
+            <span class="quick-card__icon-fallback">雨</span>
+          </span>
+          <span class="quick-card__info">
+            <span class="quick-card__titleline"><span class="quick-card__title">雨云 <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5 11 11 5M6.5 5H11v4.5"/></svg></span><span class="quick-card__tag">推广</span></span>
+            <span class="quick-card__desc">新一代云服务提供商</span>
+            <span class="quick-card__url mono">rainyun.com</span>
+          </span>
+        </a>
+        <button class="quick-card__copy" type="button" data-url="https://www.rainyun.com/MTI0MjEyNw==_" data-name="雨云" title="复制链接" aria-label="复制 雨云 链接"><svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M7 7V3.5h9.5V13H13M3.5 7H13v9.5H3.5z"/></svg></button>
+      </div>
+
+      <div class="quick-card" data-cat="promo" data-text="小兔云 xiaotucloud 云服务器 云产品 域名 推广 邀请 xiaotucloud.com">
+        <a class="quick-card__main" href="https://xiaotucloud.com/recommend/mIH0RM33RYoG" target="_blank" rel="noopener">
+          <span class="quick-card__icon" aria-hidden="true">
+            <img src="assets/img/site-icons/xiaotucloud.png" alt="" width="30" height="30" decoding="async">
+            <span class="quick-card__icon-fallback">兔</span>
+          </span>
+          <span class="quick-card__info">
+            <span class="quick-card__titleline"><span class="quick-card__title">小兔云 <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5 11 11 5M6.5 5H11v4.5"/></svg></span><span class="quick-card__tag">推广</span></span>
+            <span class="quick-card__desc">云服务器、云产品和域名服务</span>
+            <span class="quick-card__url mono">xiaotucloud.com</span>
+          </span>
+        </a>
+        <button class="quick-card__copy" type="button" data-url="https://xiaotucloud.com/recommend/mIH0RM33RYoG" data-name="小兔云" title="复制链接" aria-label="复制 小兔云 链接"><svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M7 7V3.5h9.5V13H13M3.5 7H13v9.5H3.5z"/></svg></button>
+      </div>
+
+      <div class="quick-card" data-cat="promo" data-text="workbuddy 腾讯云 ai agent 办公 智能办公 助手 推广 邀请 workbuddy.ai">
+        <a class="quick-card__main" href="https://workbuddy.ai/invite?code=ULSTJ5PK" target="_blank" rel="noopener">
+          <span class="quick-card__icon" aria-hidden="true">
+            <img src="assets/img/site-icons/workbuddy.svg" alt="" width="30" height="30" decoding="async">
+            <span class="quick-card__icon-fallback">W</span>
+          </span>
+          <span class="quick-card__info">
+            <span class="quick-card__titleline"><span class="quick-card__title">WorkBuddy <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5 11 11 5M6.5 5H11v4.5"/></svg></span><span class="quick-card__tag">推广</span></span>
+            <span class="quick-card__desc">腾讯云推出的 AI Agent 办公助手</span>
+            <span class="quick-card__url mono">workbuddy.ai</span>
+          </span>
+        </a>
+        <button class="quick-card__copy" type="button" data-url="https://workbuddy.ai/invite?code=ULSTJ5PK" data-name="WorkBuddy" title="复制链接" aria-label="复制 WorkBuddy 链接"><svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M7 7V3.5h9.5V13H13M3.5 7H13v9.5H3.5z"/></svg></button>
+      </div>
+
+      <div class="quick-card" data-cat="promo" data-text="microsoft rewards 微软积分商城 必应 搜索 积分 礼品卡 奖励 推广 邀请 rewards.bing.com">
+        <a class="quick-card__main" href="https://rewards.bing.com/welcome?rh=7AS0ZttSJNE&amp;ref=rafsrchae" target="_blank" rel="noopener">
+          <span class="quick-card__icon" aria-hidden="true">
+            <img src="assets/img/site-icons/rewards.png" alt="" width="30" height="30" decoding="async">
+            <span class="quick-card__icon-fallback">R</span>
+          </span>
+          <span class="quick-card__info">
+            <span class="quick-card__titleline"><span class="quick-card__title">Microsoft Rewards <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5 11 11 5M6.5 5H11v4.5"/></svg></span><span class="quick-card__tag">推广</span></span>
+            <span class="quick-card__desc">微软积分商城：搜索赚积分，兑换奖励</span>
+            <span class="quick-card__url mono">rewards.bing.com</span>
+          </span>
+        </a>
+        <button class="quick-card__copy" type="button" data-url="https://rewards.bing.com/welcome?rh=7AS0ZttSJNE&amp;ref=rafsrchae" data-name="Microsoft Rewards" title="复制链接" aria-label="复制 Microsoft Rewards 链接"><svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M7 7V3.5h9.5V13H13M3.5 7H13v9.5H3.5z"/></svg></button>
+      </div>
+
+      <div class="quick-card" data-cat="promo" data-text="dtmaas 蚂蚁数科 大模型 maas 平台 模型服务 推广 邀请 maas.antdigital.com">
+        <a class="quick-card__main" href="https://maas.antdigital.com/invite/QF9T6Z9B" target="_blank" rel="noopener">
+          <span class="quick-card__icon" aria-hidden="true">
+            <img src="assets/img/site-icons/dtmaas.svg" alt="" width="30" height="30" decoding="async">
+            <span class="quick-card__icon-fallback">D</span>
+          </span>
+          <span class="quick-card__info">
+            <span class="quick-card__titleline"><span class="quick-card__title">蚂蚁数科 DTMaaS <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5 11 11 5M6.5 5H11v4.5"/></svg></span><span class="quick-card__tag">推广</span></span>
+            <span class="quick-card__desc">蚂蚁数科大模型服务平台</span>
+            <span class="quick-card__url mono">maas.antdigital.com</span>
+          </span>
+        </a>
+        <button class="quick-card__copy" type="button" data-url="https://maas.antdigital.com/invite/QF9T6Z9B" data-name="蚂蚁数科 DTMaaS" title="复制链接" aria-label="复制 蚂蚁数科 DTMaaS 链接"><svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" d="M7 7V3.5h9.5V13H13M3.5 7H13v9.5H3.5z"/></svg></button>
+      </div>
+    </div>
+
+    <div class="quick-empty" id="quickEmpty" hidden>
+      <span aria-hidden="true">⌕</span>
+      <p>没有找到匹配的链接</p>
+      <button type="button" class="btn btn-ghost" id="quickReset">清除筛选</button>
+    </div>
   </div>
 </section>
 
 </main>
 </div><!-- /linksView -->
 
-<!-- ============ 页脚（两个视图共用） ============ -->
+<!-- ============ 页脚（仅首页显示） ============ -->
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-top">
       <div class="footer-brand">
         <a class="brand" href="#top" aria-label="Logist的个人主页，回到顶部">
-          <span class="brand-mark" aria-hidden="true"><img src="favicon.png?v=avatar" alt="" width="28" height="28" decoding="async"></span>
+          <span class="brand-mark" aria-hidden="true"><img src="assets/img/avatar.webp" alt="" width="28" height="28" decoding="async"></span>
           <span class="brand-text">Logist的个人主页</span>
         </a>
         <p>个人主页</p>
